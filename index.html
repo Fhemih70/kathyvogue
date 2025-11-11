@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./logo.png" type="image/x-icon">
+    <title>Kathy Vogue - Luxury Fashion Designer Portfolio</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-['Inter'] text-gray-900">
+    <!-- Header / Navigation Bar -->
+    <nav id="navbar" class="fixed top-0 w-full z-50 bg-transparent transition-all duration-300">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <img src="./logo.png" alt="Kathy Vogue" class="w-10 h-10 rounded-full">
+                <span class="text-white font-['Playfair_Display'] text-xl font-bold">Kathy Vogue</span>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="text-white hover:text-[#C5A572] transition-colors duration-300 relative group">Home
+                    <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-[#C5A572] transition-all duration-300 group-hover:w-full"></span>
+                </a>
+                <a href="#collections" class="text-white hover:text-[#C5A572] transition-colors duration-300 relative group">Collections
+                    <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-[#C5A572] transition-all duration-300 group-hover:w-full"></span>
+                </a>
+                <a href="#about" class="text-white hover:text-[#C5A572] transition-colors duration-300 relative group">About
+                    <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-[#C5A572] transition-all duration-300 group-hover:w-full"></span>
+                </a>
+                <a href="#testimonials" class="text-white hover:text-[#C5A572] transition-colors duration-300 relative group">Testimonials
+                    <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-[#C5A572] transition-all duration-300 group-hover:w-full"></span>
+                </a>
+                <a href="#book" class="text-white hover:text-[#C5A572] transition-colors duration-300 relative group">Book Me
+                    <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-[#C5A572] transition-all duration-300 group-hover:w-full"></span>
+                </a>
+            </div>
+            <div class="flex items-center space-x-4">
+                <button id="theme-toggle" class="p-2 rounded-full bg-transparent hover:bg-gray-200 dark:hover:bg-gray-700 transition">
+                    <i id="theme-icon" class="bi bi-moon"></i>
+                </button>
+                <button class="bg-[#C5A572] text-black px-6 py-2 rounded-full hover:bg-[#F9C9C2] transition-colors duration-300">Book Consultation</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen flex items-center justify-center bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1445205170230-053b83016050?ixlib=rb-4.0.3&auto=format&fit=crop&w=2071&q=80');">
+        <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+        <div class="relative z-10 text-center text-white px-4 animate-fadeUp">
+            <h1 class="text-5xl md:text-7xl font-['Playfair_Display'] font-bold mb-6">Defining Modern Elegance in Every Stitch</h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto">I craft timeless fashion experiences tailored uniquely for you.</p>
+            <div class="space-x-4">
+                <button class="bg-[#C5A572] text-black px-8 py-3 rounded-full hover:bg-[#F9C9C2] transition-all duration-300 hover:scale-105">View My Collections</button>
+                <button class="border-2 border-white text-white px-8 py-3 rounded-full hover:bg-white hover:text-black transition-all duration-300">Book a Consultation</button>
+            </div>
+        </div>
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <i class="bi bi-chevron-down text-white text-2xl"></i>
+        </div>
+    </section>
+
+    <!-- About / Designer Bio Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="animate-fadeInLeft">
+                    <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="Designer Portrait" class="w-full h-96 object-cover rounded-lg shadow-lg hover:scale-105 transition-transform duration-300">
+                </div>
+                <div class="animate-fadeInRight">
+                    <h2 class="text-4xl font-['Playfair_Display'] font-bold mb-6">About Kathy Vogue</h2>
+                    <p class="text-lg mb-6">Kathy Vogue is a contemporary fashion designer redefining luxury through craftsmanship and creativity. Every collection reflects individuality and sophistication.</p>
+                    <div class="grid grid-cols-3 gap-4 mb-6">
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-[#C5A572]">10+</div>
+                            <div class="text-sm">Years Experience</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-[#C5A572]">50+</div>
+                            <div class="text-sm">Countries Featured</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-[#C5A572]">25+</div>
+                            <div class="text-sm">Awards Won</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collections Showcase -->
+    <section id="collections" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-['Playfair_Display'] font-bold text-center mb-12">Collections</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden animate-slideUp">
+                    <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?ixlib=rb-4.0.3&auto=format&fit=crop&w=1983&q=80" alt="Collection 1" class="w-full h-64 object-cover hover:scale-110 transition-transform duration-300">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Spring Elegance</h3>
+                        <button class="bg-[#C5A572] text-black px-4 py-2 rounded-full hover:bg-[#F9C9C2] transition-colors duration-300" onclick="openModal('Spring Elegance')">View Collection</button>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden animate-slideUp" style="animation-delay: 0.2s;">
+                    <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?ixlib=rb-4.0.3&auto=format&fit=crop&w=1935&q=80" alt="Collection 2" class="w-full h-64 object-cover hover:scale-110 transition-transform duration-300">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Urban Chic</h3>
+                        <button class="bg-[#C5A572] text-black px-4 py-2 rounded-full hover:bg-[#F9C9C2] transition-colors duration-300" onclick="openModal('Urban Chic')">View Collection</button>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden animate-slideUp" style="animation-delay: 0.4s;">
+                    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="Collection 3" class="w-full h-64 object-cover hover:scale-110 transition-transform duration-300">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Evening Glamour</h3>
+                        <button class="bg-[#C5A572] text-black px-4 py-2 rounded-full hover:bg-[#F9C9C2] transition-colors duration-300" onclick="openModal('Evening Glamour')">View Collection</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal for Collections -->
+    <div class="modal fade" id="collectionModal" tabindex="-1" aria-labelledby="collectionModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title font-['Playfair_Display']" id="collectionModalLabel">Collection Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img id="modalImage" src="" alt="Collection Image" class="w-full h-64 object-cover rounded-lg mb-4">
+                    <p id="modalDescription">Detailed description of the collection goes here.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20" style="background: linear-gradient(135deg, #F9C9C2 0%, #C5A572 100%);">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-['Playfair_Display'] font-bold text-center mb-12 text-white">Testimonials</h2>
+            <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="text-center">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="Client 1" class="w-20 h-20 rounded-full mx-auto mb-4">
+                            <p class="text-lg italic mb-4 text-white">"Kathy's designs are absolutely stunning. She captured my vision perfectly."</p>
+                            <p class="font-bold text-white">Sarah Johnson - Fashion Blogger</p>
+                            <div class="flex justify-center mt-2">
+                                <i class="bi bi-star-fill text-yellow-400"></i>
+                                <i class="bi bi-star-fill text-yellow-400"></i>
+                                <i class="bi bi-star-fill text-yellow-400"></i>
+                                <i class="bi bi-star-fill text-yellow-400"></i>
+                                <i class="bi bi-star-fill text-yellow-400"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="text-center">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="Client 2" class="w-20 h-20 rounded-full mx-auto mb-4">
+                            <p class="text-lg italic mb-4 text-white">"Working with Kathy was a dream. Her attention to detail is unmatched."</p>
+                            <p class="font-bold text-white">Michael Chen - CEO</p>
+                            <div class="flex justify-center mt-2">
+                                <i class="bi bi-star-fill text-yellow-400"></i>
+                                <i class="bi bi-star-fill text-yellow-400"></i>
+                                <i class="bi bi-star-fill text-yellow-400"></i>
+                                <i class="bi bi-star-fill text-yellow-400"></i>
+                                <i class="bi bi-star-fill text-yellow-400"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section id="book" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-['Playfair_Display'] font-bold text-center mb-12">Book a Private Consultation</h2>
+            <div class="max-w-md mx-auto">
+                <form id="bookingForm" class="animate-fadeInUp">
+                    <div class="mb-4">
+                        <label for="name" class="block text-sm font-medium mb-2">Full Name *</label>
+                        <input type="text" id="name" name="name" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[#C5A572]" required>
+                    </div>
+                    <div class="mb-4">
+                        <label for="email" class="block text-sm font-medium mb-2">Email Address *</label>
+                        <input type="email" id="email" name="email" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[#C5A572]" required>
+                    </div>
+                    <div class="mb-4">
+                        <label for="phone" class="block text-sm font-medium mb-2">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[#C5A572]">
+                    </div>
+                    <div class="mb-4">
+                        <label for="datetime" class="block text-sm font-medium mb-2">Preferred Date & Time</label>
+                        <input type="datetime-local" id="datetime" name="datetime" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[#C5A572]">
+                    </div>
+                    <div class="mb-6">
+                        <label for="message" class="block text-sm font-medium mb-2">Message / Style Preference</label>
+                        <textarea id="message" name="message" rows="4" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[#C5A572]"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-[#C5A572] text-black py-3 rounded-full hover:bg-[#F9C9C2] transition-all duration-300 hover:scale-105">Submit Consultation Request</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <footer class="bg-black text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="font-['Playfair_Display'] text-xl font-bold mb-4">Kathy Vogue</h3>
+                    <p>Defining modern elegance in fashion.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="hover:text-[#C5A572] transition-colors duration-300">Home</a></li>
+                        <li><a href="#collections" class="hover:text-[#C5A572] transition-colors duration-300">Collections</a></li>
+                        <li><a href="#about" class="hover:text-[#C5A572] transition-colors duration-300">About</a></li>
+                        <li><a href="#testimonials" class="hover:text-[#C5A572] transition-colors duration-300">Testimonials</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Contact</h4>
+                    <p>Email: hello@kathyvogue.com</p>
+                    <p>Phone: +1 (555) 123-4567</p>
+                    <p>Instagram: @kathyvogue</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="hover:text-[#C5A572] transition-colors duration-300"><i class="bi bi-instagram text-2xl"></i></a>
+                        <a href="#" class="hover:text-[#C5A572] transition-colors duration-300"><i class="bi bi-facebook text-2xl"></i></a>
+                        <a href="#" class="hover:text-[#C5A572] transition-colors duration-300"><i class="bi bi-twitter text-2xl"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p>&copy; 2025 Kathy Vogue. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Book Now Button -->
+    <button id="floatingBtn" class="fixed bottom-8 right-8 bg-[#C5A572] text-black p-4 rounded-full shadow-lg hover:bg-[#F9C9C2] transition-all duration-300 hover:scale-110">
+        <i class="bi bi-calendar-check"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
